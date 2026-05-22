@@ -1,0 +1,23 @@
+# IDE and editor files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# PHP and Server files
+error_log
+php_errors.log
+.phpunit.result.cache
+
+# XAMPP/Local Configs
+*.local
+.env
